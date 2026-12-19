@@ -101,6 +101,25 @@
     .fineprint { margin: 18px 0 0; color: #817a76; font-size: 11px; line-height: 1.8; }
     .method-note { display: flex; align-items: center; gap: 14px; margin-top: 32px; padding: 21px 24px; border: 1px solid rgba(33,29,36,.13); color: var(--ink-soft); font-size: 13px; line-height: 1.8; }
     .method-note b { flex: none; color: var(--orange); font-size: 18px; }
+    .method-summary, .method-detail p { font-size: 16px; line-height: 1.8; }
+    .method-detail strong { font-size: 16px; }
+    .method-no, .method-tag, .method-meta { font-size: 13px; }
+    .method-summary { min-height: 0; }
+    .results { background: var(--white); padding: 70px 0; }
+    .results h2 { margin: 12px 0 14px; font-family: var(--serif); font-size: clamp(32px, 4vw, 50px); }
+    .results-intro { color: var(--muted); font-size: 16px; line-height: 1.8; }
+    .result-box { margin-top: 16px; border: 1px solid var(--line); background: white; }
+    .result-box summary { display: flex; align-items: center; gap: 14px; padding: 20px; cursor: pointer; list-style: none; }
+    .result-box summary::-webkit-details-marker { display: none; }
+    .result-box summary::after { content: "+"; margin-left: auto; color: var(--orange); font-size: 25px; }
+    .result-box[open] summary::after { content: "−"; }
+    .result-box summary strong { display: block; font-size: 21px; }
+    .result-box summary span { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; }
+    .result-number { display: grid !important; place-items: center; width: 42px; height: 42px; flex: none; margin: 0 !important; background: #f6e5db; color: #8b422d !important; font-weight: 800; }
+    .result-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 0 20px 20px; }
+    .result-grid a { display: block; background: var(--paper); }
+    .result-grid img { width: 100%; height: 240px; object-fit: contain; }
+    .result-grid a span { display: block; padding: 9px; color: var(--muted); font-size: 13px; text-align: center; }
     .trust { background: var(--ink); color: white; }
     .trust .section-heading p { color: rgba(255,255,255,.57); }
     .trust .eyebrow { color: var(--peach); }
@@ -197,9 +216,15 @@
       .method-grid { grid-template-columns: 1fr; gap: 11px; }
       .method-card { padding: 18px 16px 15px; }
       .method-body h3 { font-size: 22px; }
-      .method-summary { min-height: 0; margin-top: 13px; font-size: 11px; }
-      .method-detail p { font-size: 10px; }
-      .method-meta { margin-top: 12px; font-size: 10px; }
+      .method-summary { min-height: 0; margin-top: 13px; font-size: 16px; }
+      .method-detail p { font-size: 16px; }
+      .method-meta { margin-top: 12px; font-size: 14px; }
+      .results { padding: 55px 0; }
+      .result-box summary { padding: 14px; gap: 10px; }
+      .result-box summary strong { font-size: 18px; }
+      .result-box summary span { font-size: 12px; }
+      .result-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0 10px 10px; }
+      .result-grid img { height: 180px; }
       .fineprint { font-size: 10px; }
       .method-note { align-items: start; margin-top: 20px; padding: 15px; font-size: 11px; }
       .trust .gallery { grid-template-columns: 1fr 1fr; gap: 9px; }
@@ -238,6 +263,7 @@
       <a class="brand" href="#top" aria-label="六块钱票务首页"><span class="brand-mark">六</span><span>六块钱票务</span></a>
       <nav class="nav-links" aria-label="主导航">
         <a href="#methods">出票方式</a>
+        <a href="#results">票务战绩</a>
         <a href="#proof">现场记录</a>
         <a href="#service">服务说明</a>
         <a class="nav-cta" href="#contact">加微信聊聊 <span class="arrow">↗</span></a>
@@ -298,18 +324,17 @@
         <div class="method-grid">
           <article class="method-card">
             <div class="method-body">
-              <div class="method-top"><div><span class="method-no">01 / 开售抢票</span><h3>代抢</h3></div><span class="method-tag">更看重预算<br>可与本人同步尝试</span></div>
-              <p class="method-summary">按照公开开售时间，用购票人的实名信息参与抢票。适合开票节点明确、愿意接受系统分配座位的场次。</p>
-              <div class="method-detail"><strong>这种方式的特点</strong><p>费用相对轻；自己也可以同时尝试。如本人同步抢到，代抢服务费按开票前确认的规则全额退回。</p></div>
-              <div class="method-detail"><strong>付款前要确认</strong><p>座位通常由系统分配，热门场次仍可能抢不到。问清订单在哪个账号查看、服务费和票款分别怎么处理，以及未成功时的方案。</p></div>
-              <div class="method-meta">建议先确认：开售轮次、服务费规则、订单是否可在对应平台查验。</div>
+              <div class="method-top"><div><span class="method-no">01 / 开售抢票</span><h3>代抢</h3></div><span class="method-tag">更实惠的预算</span></div>
+              <p class="method-summary">用购票人的实名信息，按你选的日期、价位和要求参与抢票。一般会关注多个可售平台；想指定平台，提前告诉我。</p>
+              <div class="method-detail"><strong>这种方式的特点</strong><p>先付代抢费，抢到后补票面费用。没抢到退还代抢费，不收代抢服务费。不同热度的成功率参考约为一般场次 90%、中等热度 80%、热门 70%。实际结果受库存和开售情况影响。</p></div>
+              <div class="method-detail"><strong>付款前要确认</strong><p>座位一般由系统分配。部分平台的分座规则可能与付款时间有关，具体以前排分配规则为准。先确认票档、费用和退款时间。</p></div>
             </div>
           </article>
           <article class="method-card">
             <div class="method-body">
               <div class="method-top"><div><span class="method-no">02 / 实名录入</span><h3>录入</h3></div><span class="method-tag">可提前沟通<br>座位偏好</span></div>
-              <p class="method-summary">按场次要求将实名资料录入主办相关系统。名额可能来自转赠、合作或赞助等安排，具体来源和位置需逐场核实。</p>
-              <div class="method-detail"><strong>这种方式的特点</strong><p>部分场次可提前沟通座位需求，比完全随机分配更方便表达偏好；适合对位置有明确想法的观众。</p></div>
+              <p class="method-summary">把实名信息和选好的日期、价位、座位需求提交给主办方，由主办方按场次规则提交系统出票。</p>
+              <div class="method-detail"><strong>这种方式的特点</strong><p>部分场次可以选日期和座位，也可询问内场前排。适合预算较高、对位置有要求的客户。提供方给出的出票率参考为 95% 以上，具体以名额和场次确认为准。</p></div>
               <div class="method-detail"><strong>付款前要确认</strong><p>费用通常较高，出票时间可能较晚；录入完成后可能无法退款，也未必能再改用代抢。修改、取消和退款条件要先问清。</p></div>
               <div class="method-meta">建议先确认：录入截止时间、预计出票时间、实名资料的使用环节及退改规则。</div>
             </div>
@@ -317,15 +342,45 @@
           <article class="method-card">
             <div class="method-body">
               <div class="method-top"><div><span class="method-no">03 / 邀请名额</span><h3>邀请函</h3></div><span class="method-tag">资源较少<br>并非每场都有</span></div>
-              <p class="method-summary">部分演出会有来自演出团队或合作渠道的邀请类名额，形式可能是纸质凭证或二维码，通常还需按场次完成实名绑定。</p>
-              <div class="method-detail"><strong>这种方式的特点</strong><p>如果场次确有可用名额，入场安排和身份绑定方式可以提前核对，适合希望把进场要求了解清楚的观众。</p></div>
-              <div class="method-detail"><strong>付款前要确认</strong><p>名额有限、价格通常偏高。付款前核实名额来源、凭证形式、实名绑定和现场核验方式，不把任何方式当作绝对保证。</p></div>
+              <p class="method-summary">收到图片邀请函后，按要求扫描里面的二维码，绑定实际观演人的实名信息。支持同步的场次可在自己的大麦账号查看。</p>
+              <div class="method-detail"><strong>这种方式的特点</strong><p>邀请名额确认后可按流程绑定。提供方所述出票率为 100%，实际仍需核对名额、绑定结果和场次规则。</p></div>
+              <div class="method-detail"><strong>付款前要确认</strong><p>通常在演出前三天左右提供，时间可能变化。外地客户要考虑行程安排。价格看场次行情，有些邀请函也有折扣。提前确认价格、绑定和入场要求。</p></div>
               <div class="method-meta">建议先确认：名额是否适用于目标场次、如何验真、进场时需要准备什么。</div>
             </div>
           </article>
         </div>
         <p class="fineprint">以上是三种常见办理思路的说明。实际可选方式、出票结果和退改规则以具体演出及平台要求为准；涉及实名资料时，只在确认必要流程后提供。</p>
         <div class="method-note"><b>先把问题问清楚。</b><span>发来演出名称、日期和预算，我会按该场次说明能否办理、对应费用和需要留意的细节。</span></div>
+      </div>
+    </section>
+
+    <section class="results" id="results">
+      <div class="wrap">
+        <div class="eyebrow">TICKET RECORDS</div>
+        <h2>翻翻我们的票务记录</h2>
+        <p class="results-intro">点开下方栏目查看图片，点击图片可单独查看大图。记录仅供了解过往服务，具体场次请单独确认。</p>
+        <details class="result-box">
+          <summary><span class="result-number">01</span><div><strong>高光战绩精选</strong><span>精选票务记录与客户反馈 · 点击展开</span></div></summary>
+          <div class="result-grid">
+            <a href="图片素材/hl-images/1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/1.jpg" alt="票务记录 1"><span>记录 01</span></a>
+            <a href="图片素材/hl-images/2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/2.jpg" alt="票务记录 2"><span>记录 02</span></a>
+            <a href="图片素材/hl-images/3.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/3.jpg" alt="票务记录 3"><span>记录 03</span></a>
+            <a href="图片素材/hl-images/4.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/4.jpg" alt="票务记录 4"><span>记录 04</span></a>
+            <a href="图片素材/hl-images/5.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/5.jpg" alt="票务记录 5"><span>记录 05</span></a>
+            <a href="图片素材/hl-images/6.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/6.jpg" alt="票务记录 6"><span>记录 06</span></a>
+            <a href="图片素材/hl-images/7.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/7.jpg" alt="票务记录 7"><span>记录 07</span></a>
+            <a href="图片素材/hl-images/8.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/hl-images/8.jpg" alt="票务记录 8"><span>记录 08</span></a>
+          </div>
+        </details>
+        <details class="result-box">
+          <summary><span class="result-number">02</span><div><strong>日常战绩册</strong><span>部分票务沟通与订单记录 · 点击展开</span></div></summary>
+          <div class="result-grid">
+            <a href="图片素材/zj-images/1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/zj-images/1.jpg" alt="票务记录 1"><span>记录 01</span></a>
+            <a href="图片素材/zj-images/2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/zj-images/2.jpg" alt="票务记录 2"><span>记录 02</span></a>
+            <a href="图片素材/zj-images/3.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/zj-images/3.jpg" alt="票务记录 3"><span>记录 03</span></a>
+            <a href="图片素材/zj-images/4.jpg" target="_blank" rel="noopener"><img loading="lazy" src="图片素材/zj-images/4.jpg" alt="票务记录 4"><span>记录 04</span></a>
+          </div>
+        </details>
       </div>
     </section>
 
