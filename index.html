@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#211d24">
   <meta name="description" content="六块钱票务｜演唱会票务咨询与抢票服务。先把规则、票价和流程讲清楚，再一起把期待落到现场。">
+  <link rel="preload" as="image" imagesrcset="media-v3/1.jpg 640w, media-v3/hero-wide.jpg 960w" imagesizes="(max-width: 620px) min(400px, 87vw), 420px" fetchpriority="high">
   <title>六块钱票务｜把期待，带到现场</title>
   <style>
     :root {
@@ -41,12 +42,12 @@
     .nav-cta { padding: 11px 18px; border: 1px solid rgba(255,255,255,.52); border-radius: 30px; color: white !important; }
     .hero { position: relative; min-height: 760px; display: flex; align-items: center; overflow: hidden; background: var(--ink); color: white; }
     .hero::before { content: ""; position: absolute; width: 720px; height: 720px; right: -170px; top: 50px; border-radius: 50%; background: radial-gradient(circle, rgba(241,120,85,.19), rgba(114,66,67,.09) 42%, transparent 70%); pointer-events: none; }
-    .hero::after { content: "LIVE / 2025—"; position: absolute; right: -48px; bottom: 86px; color: rgba(255,255,255,.055); font-size: clamp(60px, 10vw, 150px); font-weight: 900; letter-spacing: -.08em; white-space: nowrap; pointer-events: none; }
+    .hero::after { content: "LIVE"; position: absolute; right: -48px; bottom: 86px; color: rgba(255,255,255,.055); font-size: clamp(60px, 10vw, 150px); font-weight: 900; letter-spacing: -.08em; white-space: nowrap; pointer-events: none; }
     .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 60px; padding-top: 88px; padding-bottom: 54px; }
     .hero-copy { padding: 42px 0; }
     .hero .eyebrow { color: var(--peach); }
     .hero h1 { margin: 26px 0 21px; font-family: var(--serif); font-size: clamp(46px, 6.2vw, 76px); line-height: 1.19; letter-spacing: -.065em; font-weight: 600; }
-    .hero h1 span { color: var(--orange); white-space: nowrap; }
+    .hero h1 span { color: var(--orange); }
     .hero-intro { margin: 0; color: rgba(255,255,255,.72); font-size: 16px; line-height: 2; }
     .hero-intro strong { color: white; font-weight: 600; }
     .hero-actions { display: flex; align-items: center; gap: 24px; margin-top: 35px; }
@@ -61,7 +62,7 @@
     .hero-proof span { color: rgba(255,255,255,.52); font-size: 11px; letter-spacing: .04em; }
     .hero-visual { position: relative; width: min(100%, 440px); justify-self: end; padding: 14px; border: 1px solid rgba(255,255,255,.22); border-radius: 5px; background: rgba(255,255,255,.05); transform: rotate(2deg); }
     .hero-image-wrap { position: relative; }
-    .hero-image-wrap > img { width: 100%; height: 390px; object-fit: cover; object-position: center 33%; filter: saturate(.82); }
+    .hero-image-wrap img { width: 100%; height: 390px; object-fit: cover; object-position: center 33%; }
     .visual-caption { position: absolute; left: -40px; bottom: 22px; width: 220px; padding: 18px 20px; background: var(--white); color: var(--ink); box-shadow: 0 16px 40px rgba(0,0,0,.2); transform: rotate(-2deg); }
     .visual-caption small { display: block; color: var(--orange); font-size: 10px; font-weight: 800; letter-spacing: .12em; }
     .visual-caption strong { display: block; margin-top: 7px; font-family: var(--serif); font-size: 18px; }
@@ -76,12 +77,6 @@
     .ticker { overflow: hidden; background: var(--orange); color: var(--ink); }
     .ticker-inner { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 5vw, 68px); min-height: 62px; font-size: 12px; font-weight: 800; letter-spacing: .08em; }
     .ticker span::before { content: "✳"; margin-right: 12px; color: rgba(33,29,36,.52); }
-    .manifesto { padding: 118px 0 110px; text-align: center; }
-    .manifesto .eyebrow { justify-content: center; }
-    .manifesto blockquote { max-width: 920px; margin: 28px auto 20px; font-family: var(--serif); font-size: clamp(34px, 5.4vw, 66px); font-weight: 600; line-height: 1.42; letter-spacing: -.05em; }
-    .manifesto blockquote em { color: var(--orange); font-style: normal; }
-    .manifesto p { max-width: 570px; margin: 0 auto; color: var(--muted); font-size: 14px; line-height: 2; }
-    .manifesto-rule { width: 1px; height: 46px; margin: 34px auto 0; background: var(--orange); }
     .methods { background: #eee9e3; }
     .methods .section-heading { margin-bottom: 44px; }
     .method-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -168,7 +163,7 @@
       .hero-grid { grid-template-columns: 1fr .82fr; gap: 24px; padding-top: 130px; padding-bottom: 60px; }
       .hero h1 { font-size: clamp(42px, 7vw, 62px); }
       .hero-visual { width: 100%; }
-      .hero-image-wrap > img { height: 340px; }
+      .hero-image-wrap img { height: 340px; }
       .visual-caption { left: -16px; width: 190px; }
       .section-heading { align-items: start; flex-direction: column; gap: 15px; margin-bottom: 34px; }
       .section-heading p { max-width: 500px; }
@@ -199,7 +194,7 @@
       .hero-proof strong { font-size: 18px; }
       .hero-proof span { max-width: 92px; font-size: 9px; }
       .hero-visual { width: 80%; max-width: 350px; margin: 9px 12px 10px auto; padding: 9px; }
-      .hero-image-wrap > img { height: 270px; }
+      .hero-image-wrap img { height: 270px; }
       .visual-caption { left: -25px; bottom: 18px; width: 174px; padding: 13px 15px; }
       .visual-caption strong { font-size: 15px; }
       .visual-caption span { font-size: 10px; }
@@ -208,9 +203,6 @@
       .visual-proof-copy span { font-size: 8px; }
       .record-thumb { width: 61px; height: 65px; }
       .ticker-inner { justify-content: flex-start; width: max-content; padding: 0 20px; min-height: 50px; gap: 22px; font-size: 10px; }
-      .manifesto { padding: 77px 0 73px; }
-      .manifesto blockquote { margin: 23px auto 17px; font-size: clamp(34px, 9vw, 47px); }
-      .manifesto p { font-size: 12px; }
       .section-heading h2 { font-size: 35px; }
       .section-heading p { font-size: 12px; }
       .method-grid { grid-template-columns: 1fr; gap: 11px; }
@@ -251,7 +243,7 @@
       .contact > .wrap > p { font-size: 11px; }
       .qr-card { width: min(255px, calc(100% - 36px)); }
       .footer-inner { flex-direction: column; gap: 6px; }
-      .mobile-dock { position: fixed; z-index: 20; right: 0; bottom: 0; left: 0; display: flex; justify-content: center; padding: 10px 18px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,253,249,.95); border-top: 1px solid var(--line); backdrop-filter: blur(12px); }
+      .mobile-dock { position: fixed; z-index: 20; right: 0; bottom: 0; left: 0; display: flex; justify-content: center; padding: 10px 18px calc(10px + env(safe-area-inset-bottom)); background: #fffdf9; border-top: 1px solid var(--line);  }
       .mobile-dock a { width: min(100%, 520px); min-height: 44px; border-radius: 3px; background: var(--orange); color: var(--ink); display: flex; justify-content: center; align-items: center; font-size: 13px; font-weight: 800; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
@@ -321,7 +313,6 @@
     .hero-intro { color:rgba(255,255,255,.82); }
     .hero-proof span { color:rgba(255,255,255,.72); font-size:12px; }
     .hero-visual { box-shadow:0 22px 58px rgba(0,0,0,.22); }
-    .manifesto p,.section-heading p { font-size:16px; }
     .eyebrow { color:#ab4c35; }
     .methods .section-heading { margin-bottom:25px; }
     .methods .lkq-compare { margin:0; max-width:none; }
@@ -381,7 +372,7 @@
       .hero-grid { grid-template-columns:1fr; gap:25px; padding-top:110px; padding-bottom:58px; }
       .hero-copy { padding:14px 0 0; }
       .hero-visual { width:min(82%,470px); justify-self:center; margin:0 auto; }
-      .hero-image-wrap > img { height:300px; }
+      .hero-image-wrap img { height:300px; }
       .nav-links a:not(.nav-cta) { display:none; }
       .mobile-nav { display:block; }
       .mobile-nav .wrap { display:flex; align-items:center; justify-content:space-between; gap:8px; border-bottom:1px solid rgba(255,255,255,.13); }
@@ -414,7 +405,7 @@
       .hero-proof span { font-size:11px; max-width:none; }
       .hero-proof strong { font-size:19px; }
       .hero-visual { width:100%; max-width:420px; margin:0 auto; padding:9px; transform:none; }
-      .hero-image-wrap > img { height:clamp(185px,58vw,270px); }
+      .hero-image-wrap img { height:clamp(185px,58vw,270px); }
       .visual-caption { left:9px; bottom:9px; width:clamp(145px,48%,185px); transform:none; padding:10px 12px; }
       .visual-caption small { font-size:9px; }
       .visual-caption strong { font-size:15px; }
@@ -424,9 +415,6 @@
       .record-thumb { width:60px; height:66px; }
       .ticker-inner { width:100%; justify-content:center; flex-wrap:wrap; gap:7px 14px; padding:12px 8px; font-size:11px; min-height:48px; text-align:center; }
       .ticker span::before { margin-right:6px; }
-      .manifesto { padding:50px 0; }
-      .manifesto blockquote { font-size:clamp(27px,8.2vw,43px); margin:20px 0; }
-      .manifesto p,.section-heading p { font-size:15px; line-height:1.8; }
       .section-heading h2 { font-size:clamp(29px,8vw,36px); }
       .methods .section-heading { margin-bottom:22px; }
       .methods .lkq-compare { margin:0; }
@@ -484,6 +472,76 @@
     }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button:hover,.gallery figure:hover img { transform:none; } }
 
+
+    .section-heading p { font-size:16px; line-height:1.8; }
+    .hero h1 span { text-wrap:balance; }
+    .section { padding-block:clamp(48px,7vw,88px); }
+    .methods .section-heading { align-items:center; }
+    .section-heading h2, .contact h2, .closing h2 { text-wrap:balance; }
+    .hero h1 { font-size:clamp(36px,5.65vw,74px); }
+    .hero-image-wrap,.gallery figure { background:#383138; }
+    .photo-open { display:block; cursor:zoom-in; }
+    .visual-caption,.gallery figcaption { pointer-events:none; }
+    .photo-open::after { content:"放大 ↗"; position:absolute; right:10px; top:10px; background:rgba(24,19,23,.78); color:white; padding:5px 10px; font-size:12px; border-radius:18px; }
+    .record-thumb { display:block; cursor:zoom-in; }
+    .gallery .photo-open { position:absolute; inset:0; }
+    .gallery figure { width:100%; min-width:0; }
+    .photo-open:focus-visible { outline-offset:-4px; }
+    .photo-open:focus-visible::after { background:var(--orange); color:var(--ink); }
+    .gallery .photo-open img { min-height:0; }
+    .gallery figcaption { font-size:15px; }
+    .result-grid a { cursor:zoom-in; }
+    .result-grid a span { font-size:14px; color:#534945; }
+    .result-box summary::after { content:"展开 ＋"; font-size:14px; color:#954128; white-space:nowrap; }
+    .result-box[open] summary::after { content:"收起 −"; }
+    .result-box[open] summary { background:#fbf6f1; margin-bottom:12px; }
+    .lkq-compare .lkq-compare__head { position:sticky; top:0; z-index:2; background:var(--card); box-shadow:0 2px 0 #e8dfd8; }
+    .lkq-compare .lkq-compare__col { padding:0; }
+    .lkq-compare__col a { display:block; padding:12px; color:#99432a; }
+    .lkq-compare__col a:hover { background:#f8f3ec; }
+    .lkq-compare .lkq-compare__col small { display:inline; }
+    .method-summary,.method-detail p,.method-detail strong,.faq-item p { font-size:16px; }
+    .method-card:target { outline:2px solid #bd5435; outline-offset:2px; }
+    .method-summary { margin-bottom:12px; }
+    .method-extra { margin-top:0; }
+    .method-no,.service-item .n,.closing h2 span { color:#a4452a; }
+    .method-extra summary { min-height:48px; }
+    .qr-card span { font-size:13px; color:#5c5554; }
+    .qr-image-link img { height:auto; }
+    #viewer:not([open]) { display:none; }
+    #viewer { width:100%; height:100%; height:100dvh; max-width:none; max-height:none; padding:0; border:none; margin:0; background:#18151b; color:white; }
+    #viewer[open] { display:grid; grid-template-rows:auto minmax(0,1fr) auto; }
+    #viewer::backdrop { background:#18151b; }
+    .view-bar { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:8px 14px; font-size:14px; }
+    .view-bar:first-child { padding-top:max(8px,env(safe-area-inset-top)); }
+    .view-bar:last-child { padding-bottom:max(8px,env(safe-area-inset-bottom)); }
+    .view-bar button { color:white; font:inherit; padding:0 14px; border:1px solid #716872; background:#302b32; min-height:44px; border-radius:8px; cursor:pointer; white-space:nowrap; }
+    .view-bar a { color:var(--peach); padding:10px 0; }
+    .view-frame { overflow:auto; overscroll-behavior:contain; }
+    .view-frame img { width:100%; height:100%; object-fit:contain; cursor:zoom-in; }
+    .view-frame.zoom img { width:max(100%,min(190%,1400px)); height:auto; max-width:none; cursor:zoom-out; }
+    html.viewing { overflow:hidden; }
+    @media(max-width:850px){
+      .hero h1 { font-size:clamp(35px,9.8vw,58px); }
+      .method-body h3 { font-size:25px; }
+      .result-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .gallery figure,.gallery figure:first-child { min-height:0; aspect-ratio:3/4; }
+      .trust .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .gallery figure:first-child { grid-column:span 2; aspect-ratio:5/4; }
+    }
+    @media(max-width:680px){
+      .lkq-compare .lkq-compare__head .lkq-compare__label,.lkq-compare .lkq-compare__col a span { display:none; }
+      .lkq-compare__col a { padding:8px 4px; text-align:center; font-size:12px; }
+      .lkq-compare .lkq-compare__cell:not(.lkq-compare__col) { font-size:14px; padding:9px 6px; }
+      .gallery figcaption { font-size:13px; }
+      .result-box summary { padding:14px 10px; gap:8px; }
+      .result-number { width:32px; height:36px; }
+      .hero::after { display:none; }
+      .hero-visual { box-shadow:none; }
+      .mobile-dock .dock-contact { font-size:clamp(12px,3.6vw,14px); }
+      .section-heading p { font-size:15px; }
+    }
+    @media(max-height:480px){ .lkq-compare .lkq-compare__head { position:static; } }
   </style>
 </head>
 <body>
@@ -507,9 +565,9 @@
     <section class="hero" id="top">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow">A TICKET FRIEND, FOR REAL</div>
+          <div class="eyebrow">演唱会票务咨询</div>
           <h1>热门演唱会<br>抢不到票？<br><span>我来帮你搞定。</span></h1>
-          <p class="hero-intro"><strong>Hi，尊贵的追星人。</strong><br>这里是六块钱票务，从业 3 年，有协作抢票团队。<br>冷门场次有合适折扣，也会帮你一起看看。</p>
+          <p class="hero-intro"><strong>你好，我是六块钱。</strong><br>告诉我想看的演出、城市和预算，我帮你看看有哪些选择。<br>有合适的折扣，也会告诉你。</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#contact">先聊场次与预算 <span class="arrow">↗</span></a>
             <a class="button-link" href="#compare">对比三种方式 ↓</a>
@@ -522,13 +580,13 @@
         </div>
         <div class="hero-visual">
           <div class="hero-image-wrap">
-            <img fetchpriority="high" decoding="async" src="图片素材/1.jpg" alt="多场演出订单与票务记录截图">
+            <a class="photo-open" href="media-v3/1-full.jpg"><img fetchpriority="high" srcset="media-v3/1.jpg 640w, media-v3/hero-wide.jpg 960w" sizes="(max-width: 620px) min(400px, 87vw), 420px" width="640" height="853" decoding="async" src="media-v3/1.jpg" alt="多场演出订单与票务记录截图"></a>
             <div class="visual-caption"><small>REAL WORK, REAL MOMENTS</small><strong>沟通过程可回看</strong><span>有记录，也有明确的联系渠道。</span></div>
           </div>
           <div class="visual-proof-strip">
             <div class="visual-proof-copy"><small>REAL RECORDS</small><strong>服务记录持续更新</strong><span>订单状态与沟通过程留痕</span></div>
-            <div class="record-thumb"><img loading="lazy" decoding="async" src="图片素材/18.jpg" alt="多台手机上的订单状态记录"><span>订单记录</span></div>
-            <div class="record-thumb"><img loading="lazy" decoding="async" src="图片素材/19.jpg" alt="演出订单记录与票务信息"><span>服务记录</span></div>
+            <a class="record-thumb" href="media-v3/18-full.jpg"><img loading="lazy" fetchpriority="low" width="180" height="240" decoding="async" src="media-v3/18.jpg" alt="多台手机上的订单状态记录"><span>订单记录</span></a>
+            <a class="record-thumb" href="media-v3/19-full.jpg"><img loading="lazy" fetchpriority="low" width="180" height="240" decoding="async" src="media-v3/19.jpg" alt="演出订单记录与票务信息"><span>服务记录</span></a>
           </div>
         </div>
       </div>
@@ -538,32 +596,22 @@
       <div class="wrap ticker-inner"><span>一次交易，终生朋友</span><span>靠谱，是底线</span><span>把期待带到现场</span></div>
     </div>
 
-    <section class="manifesto">
-      <div class="wrap">
-        <div class="eyebrow">A LITTLE TRUST GOES A LONG WAY</div>
-        <blockquote>把重要信息说在前面，<br><em>每一步都有迹可循。</em></blockquote>
-        <p>场次、费用和办理方式逐项确认。<br>了解清楚之后，再决定是否继续。</p>
-        <div class="manifesto-rule"></div>
-      </div>
-    </section>
+
 
     <section class="section methods" id="methods">
       <div class="wrap">
         <div class="section-heading">
-          <div><div class="eyebrow">THREE WAYS TO GET IN</div><h2>实名电子票，先看懂<br>再选适合自己的方式。</h2></div>
-          <p>价格、付款节奏和适用场次都不同。具体能否操作，会先根据演出规则确认。</p>
+          <div><div class="eyebrow">THREE WAYS TO GET IN</div><h2>三种出票方式怎么选？</h2></div>
+          <p>先比较费用、座位和退款条件。点一下表头的出票方式，就能看办理细节。</p>
         </div>
 
-        <section class="lkq-compare" id="compare" aria-labelledby="lkq-compare-title">
-  <p class="lkq-compare__eyebrow">QUICK COMPARISON</p>
-  <h3 id="lkq-compare-title" class="lkq-compare__title">三种出票方式，一眼看懂。</h3>
-  <p class="lkq-compare__intro">预算、付款、退改、座位和时间，先聊清楚再决定。</p>
+        <section class="lkq-compare" id="compare" aria-label="三种出票方式对比">
   <div class="lkq-compare__grid" role="table" aria-label="代抢、录入、邀请函的付款及退改等对比">
     <div class="lkq-compare__row lkq-compare__head" role="row">
       <div class="lkq-compare__label" role="columnheader">对比项目</div>
-      <div class="lkq-compare__col lkq-compare__cell" role="columnheader" style="--accent:var(--orange)"><span>01 / 开售</span><b>代抢</b><small>预算优先</small></div>
-      <div class="lkq-compare__col lkq-compare__cell" role="columnheader" style="--accent:var(--purple)"><span>02 / 实名</span><b>录入</b><small>有座位偏好</small></div>
-      <div class="lkq-compare__col lkq-compare__cell" role="columnheader" style="--accent:var(--green)"><span>03 / 名额</span><b>邀请函</b><small>看场次资源</small></div>
+      <div class="lkq-compare__col lkq-compare__cell" role="columnheader" style="--accent:var(--orange)"><a href="#option-1"><span>01 / 开售</span><b>代抢</b><small>预算优先</small> ↘</a></div>
+      <div class="lkq-compare__col lkq-compare__cell" role="columnheader" style="--accent:var(--purple)"><a href="#option-2"><span>02 / 实名</span><b>录入</b><small>有座位偏好</small> ↘</a></div>
+      <div class="lkq-compare__col lkq-compare__cell" role="columnheader" style="--accent:var(--green)"><a href="#option-3"><span>03 / 名额</span><b>邀请函</b><small>看场次资源</small> ↘</a></div>
     </div>
     <div class="lkq-compare__row" role="row">
       <div class="lkq-compare__label" role="rowheader">预算与费用</div>
@@ -602,19 +650,19 @@
     <a class="lkq-compare__button" href="#contact">先聊场次与预算 <span aria-hidden="true">↗</span></a>
   </div>
 </section>
-        <div class="method-detail-heading" id="method-details"><p class="eyebrow">MORE DETAILS</p><h3>三种方式，展开看细节。</h3><p>付款、退改与出票时间，以具体场次确认的信息为准。</p></div>
+        <div class="method-detail-heading" id="method-details"><p class="eyebrow">MORE DETAILS</p><h3>办理细节和注意事项</h3><p>付款、退改与出票时间，以具体场次确认的信息为准。</p></div>
         <div class="method-grid">
-          <article class="method-card">
+          <article class="method-card" id="option-1">
             <div class="method-body">
               <div class="method-top"><div><span class="method-no">01 / 开售抢票</span><h3>代抢</h3></div><span class="method-tag">更实惠的预算</span></div>
               <p class="method-summary">用购票人的实名信息，按你选的日期、价位和要求参与抢票。一般会关注多个可售平台；想指定平台，提前告诉我。</p>
               <details class="method-extra" open><summary>查看办理、付款与退改细节</summary>
               <div class="method-detail"><strong>这种方式的特点</strong><p>先付代抢费，抢到后补票面费用。没抢到退还代抢费，不收代抢服务费。不同热度的成功率参考约为一般场次 90%、中等热度 80%、热门 70%。实际结果受库存和开售情况影响。</p></div>
-              <div class="method-detail"><strong>付款前要确认</strong><p>座位一般由系统分配。部分平台的分座规则可能与付款时间有关，具体以前排分配规则为准。先确认票档、费用和退款时间。</p></div>
+              <div class="method-detail"><strong>付款前要确认</strong><p>座位一般由系统分配。我们会尽快付款，但不能保证分到前排。先确认票档、费用和退款时间。</p></div>
               </details>
             </div>
           </article>
-          <article class="method-card">
+          <article class="method-card" id="option-2">
             <div class="method-body">
               <div class="method-top"><div><span class="method-no">02 / 实名录入</span><h3>录入</h3></div><span class="method-tag">可提前沟通<br>座位偏好</span></div>
               <p class="method-summary">把实名信息和选好的日期、价位、座位需求提交给主办方，由主办方按场次规则提交系统出票。</p>
@@ -625,7 +673,7 @@
               </details>
             </div>
           </article>
-          <article class="method-card">
+          <article class="method-card" id="option-3">
             <div class="method-body">
               <div class="method-top"><div><span class="method-no">03 / 邀请名额</span><h3>邀请函</h3></div><span class="method-tag">资源较少<br>并非每场都有</span></div>
               <p class="method-summary">收到图片邀请函后，按要求扫描里面的二维码，绑定实际观演人的实名信息。支持同步的场次可在自己的大麦账号查看。</p>
@@ -637,8 +685,7 @@
             </div>
           </article>
         </div>
-        <p class="fineprint">以上是三种常见办理思路的说明。实际可选方式、出票结果和退改规则以具体演出及平台要求为准；涉及实名资料时，只在确认必要流程后提供。</p>
-        <div class="method-note"><b>先把问题问清楚。</b><span>发来演出名称、日期和预算，我会按该场次说明能否办理、对应费用和需要留意的细节。</span></div>
+
       </div>
     </section>
 
@@ -646,27 +693,27 @@
       <div class="wrap">
         <div class="eyebrow">TICKET RECORDS</div>
         <h2>翻翻我们的票务记录</h2>
-        <p class="results-intro">点开下方栏目查看图片，点击图片可单独查看大图。记录仅供了解过往服务，具体场次请单独确认。</p>
+        <p class="results-intro">点开相册，轻点图片就能放大看。过往记录仅供参考。</p>
         <details class="result-box">
-          <summary><span class="result-number">01</span><div><strong>高光战绩精选</strong><span>精选票务记录与客户反馈 · 点击展开</span></div></summary>
+          <summary><span class="result-number">01</span><div><strong>高光战绩精选</strong><span>订单与客户反馈 · 8 张</span></div></summary>
           <div class="result-grid">
-            <a href="图片素材/hl-images/1.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/1.jpg" alt="票务记录 1"><span>记录 01</span></a>
-            <a href="图片素材/hl-images/2.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/2.jpg" alt="票务记录 2"><span>记录 02</span></a>
-            <a href="图片素材/hl-images/3.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/3.jpg" alt="票务记录 3"><span>记录 03</span></a>
-            <a href="图片素材/hl-images/4.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/4.jpg" alt="票务记录 4"><span>记录 04</span></a>
-            <a href="图片素材/hl-images/5.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/5.jpg" alt="票务记录 5"><span>记录 05</span></a>
-            <a href="图片素材/hl-images/6.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/6.jpg" alt="票务记录 6"><span>记录 06</span></a>
-            <a href="图片素材/hl-images/7.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/7.jpg" alt="票务记录 7"><span>记录 07</span></a>
-            <a href="图片素材/hl-images/8.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/hl-images/8.jpg" alt="票务记录 8"><span>记录 08</span></a>
+            <a href="media-v3/hl1-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="517" decoding="async" src="media-v3/hl1.jpg" alt="高光战绩第1张"><span>记录 01</span></a>
+            <a href="media-v3/hl2-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="670" decoding="async" src="media-v3/hl2.jpg" alt="高光战绩第2张"><span>记录 02</span></a>
+            <a href="media-v3/hl3-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="843" decoding="async" src="media-v3/hl3.jpg" alt="高光战绩第3张"><span>记录 03</span></a>
+            <a href="media-v3/hl4-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="588" decoding="async" src="media-v3/hl4.jpg" alt="高光战绩第4张"><span>记录 04</span></a>
+            <a href="media-v3/hl5-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="354" decoding="async" src="media-v3/hl5.jpg" alt="高光战绩第5张"><span>记录 05</span></a>
+            <a href="media-v3/hl6-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="841" decoding="async" src="media-v3/hl6.jpg" alt="高光战绩第6张"><span>记录 06</span></a>
+            <a href="media-v3/hl7-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="842" decoding="async" src="media-v3/hl7.jpg" alt="高光战绩第7张"><span>记录 07</span></a>
+            <a href="media-v3/hl8-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="674" decoding="async" src="media-v3/hl8.jpg" alt="高光战绩第8张"><span>记录 08</span></a>
           </div>
         </details>
         <details class="result-box">
-          <summary><span class="result-number">02</span><div><strong>日常战绩册</strong><span>部分票务沟通与订单记录 · 点击展开</span></div></summary>
+          <summary><span class="result-number">02</span><div><strong>日常战绩册</strong><span>朋友圈与购票记录 · 4 张</span></div></summary>
           <div class="result-grid">
-            <a href="图片素材/zj-images/1.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/zj-images/1.jpg" alt="票务记录 1"><span>记录 01</span></a>
-            <a href="图片素材/zj-images/2.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/zj-images/2.jpg" alt="票务记录 2"><span>记录 02</span></a>
-            <a href="图片素材/zj-images/3.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/zj-images/3.jpg" alt="票务记录 3"><span>记录 03</span></a>
-            <a href="图片素材/zj-images/4.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="图片素材/zj-images/4.jpg" alt="票务记录 4"><span>记录 04</span></a>
+            <a href="media-v3/zj1-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="464" decoding="async" src="media-v3/zj1.jpg" alt="日常战绩第1张"><span>记录 01</span></a>
+            <a href="media-v3/zj2-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="362" decoding="async" src="media-v3/zj2.jpg" alt="日常战绩第2张"><span>记录 02</span></a>
+            <a href="media-v3/zj3-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="441" decoding="async" src="media-v3/zj3.jpg" alt="日常战绩第3张"><span>记录 03</span></a>
+            <a href="media-v3/zj4-full.jpg" target="_blank" rel="noopener"><img loading="lazy" fetchpriority="low" width="388" height="421" decoding="async" src="media-v3/zj4.jpg" alt="日常战绩第4张"><span>记录 04</span></a>
           </div>
         </details>
       </div>
@@ -679,9 +726,9 @@
           <p>不注重客户体验的生意都不长久。现场的每个角落，都见证着那份闪闪发亮的期待。</p>
         </div>
         <div class="gallery">
-          <figure><img loading="lazy" decoding="async" src="assets/现场记录-14.jpg" alt="演出现场和观众记录"><figcaption><span>LIVE MOMENTS / 01</span>现场的每一份喜悦，都值得留住</figcaption></figure>
-          <figure><img loading="lazy" decoding="async" src="assets/现场记录-15.jpg" alt="不同演出场馆的服务记录"><figcaption><span>LIVE MOMENTS / 02</span>从屏幕里等到场馆灯光亮起</figcaption></figure>
-          <figure><img loading="lazy" decoding="async" src="assets/现场记录-16.jpg" alt="演出现场的观众与票务记录"><figcaption><span>LIVE MOMENTS / 03</span>把期待，定格在那一刻</figcaption></figure>
+          <figure><a class="photo-open" href="media-v3/14-full.jpg"><img loading="lazy" fetchpriority="low" width="760" height="1013" decoding="async" src="media-v3/14.jpg" alt="演出现场和观众记录"></a><figcaption><span>LIVE MOMENTS / 01</span>现场的每一份喜悦，都值得留住</figcaption></figure>
+          <figure><a class="photo-open" href="media-v3/15-full.jpg"><img loading="lazy" fetchpriority="low" width="760" height="1013" decoding="async" src="media-v3/15.jpg" alt="不同演出场馆的服务记录"></a><figcaption><span>LIVE MOMENTS / 02</span>从屏幕里等到场馆灯光亮起</figcaption></figure>
+          <figure><a class="photo-open" href="media-v3/16-full.jpg"><img loading="lazy" fetchpriority="low" width="760" height="1013" decoding="async" src="media-v3/16.jpg" alt="演出现场的观众与票务记录"></a><figcaption><span>LIVE MOMENTS / 03</span>把期待，定格在那一刻</figcaption></figure>
         </div>
         <div class="trust-caption"><span>六块钱票务 · 演出现场记录</span><span>客户反馈与业务记录，朋友圈可继续翻阅</span></div>
       </div>
@@ -698,7 +745,7 @@
           <article class="service-item"><span class="n">01</span><div><h3>先把需求聊具体</h3><p>告诉我演出、场次、票档和预算。先判断有没有合适方案，不合适的会提前说。</p></div></article>
           <article class="service-item"><span class="n">02</span><div><h3>费用与付款方式说在前面</h3><p>不同方式价格和付款节奏不同。是否需要全款、费用包含什么，确认前会说明。</p></div></article>
           <article class="service-item"><span class="n">03</span><div><h3>进展可以问，遇事有人在</h3><p>业务过程有记录，遇到问题及时沟通；实名、退改和入场要求以演出及平台规则为准。</p></div></article>
-          <article class="service-item"><span class="n">04</span><div><h3>不拿低价当唯一卖点</h3><p>一分钱一分货。比起盲目追最低价，我更希望你买得明白、看得开心。</p></div></article>
+          <article class="service-item"><span class="n">04</span><div><h3>把退改条件写清楚</h3><p>付款前一起确认能不能改期、没抢到退多少、多久能到账，方便你随时翻看聊天记录。</p></div></article>
         </div>
       </div>
     </section>
@@ -738,7 +785,7 @@
         <h2>先认识一下，再聊你想看的演出。</h2>
         <p>扫码添加微信｜发我演出名称、场次和预算，我来帮你看看。</p>
         <div class="qr-card">
-          <a class="qr-image-link" href="图片素材/17.jpg" target="_blank" rel="noopener" aria-label="查看微信二维码大图"><img src="图片素材/17.jpg" loading="lazy" decoding="async" alt="六块钱微信二维码，扫码添加好友"></a>
+          <a class="qr-image-link" href="media-v3/17-full.jpg" target="_blank" rel="noopener" aria-label="查看微信二维码大图"><img loading="lazy" fetchpriority="low" width="660" height="871" decoding="async" src="media-v3/17.jpg" alt="六块钱微信二维码，扫码添加好友"></a>
           <strong>微信扫码加好友</strong>
           <span>六块钱 · 票务咨询</span><span class="qr-tip">手机用户可长按二维码保存或识别</span>
         </div>
@@ -763,6 +810,83 @@
       });
       if (small.addEventListener) small.addEventListener('change', setDefaults);
       else if (small.addListener) small.addListener(setDefaults);
+    }());
+  </script>
+  <dialog id="viewer" aria-label="图片预览">
+    <div class="view-bar"><span id="view-label" aria-live="polite"></span><button type="button" id="close-photo" autofocus>关闭 ×</button></div>
+    <div class="view-frame"><img alt=""></div>
+    <div class="view-bar"><button type="button" id="prev-photo">上一张</button><a id="full-photo" target="_blank" rel="noopener">单独查看 ↗</a><button type="button" id="next-photo">下一张</button></div>
+  </dialog>
+  <script>
+    (function () {
+      function showOption(hash) {
+        if (!/^#option-[123]$/.test(hash)) return;
+        document.querySelector(hash + ' details').open = true;
+      }
+      document.querySelectorAll('.lkq-compare__col a').forEach(function (link) {
+        link.addEventListener('click', function () { showOption(link.hash); });
+      });
+      showOption(location.hash);
+      window.addEventListener('hashchange', function () { showOption(location.hash); });
+
+      var viewer = document.getElementById('viewer');
+      if (!viewer.showModal) return;
+      var frame = viewer.querySelector('.view-frame');
+      var photo = frame.querySelector('img');
+      var label = document.getElementById('view-label');
+      var group, index, request;
+      function display(i) {
+        index = (i + group.length) % group.length;
+        var link = group[index], preview = link.querySelector('img');
+        var count = (index + 1) + ' / ' + group.length;
+        frame.classList.remove('zoom');
+        frame.scrollTop = frame.scrollLeft = 0;
+        photo.alt = preview.alt;
+        photo.src = preview.currentSrc || preview.src;
+        document.getElementById('full-photo').href = link.href;
+        label.textContent = count + ' · 加载大图中';
+        var pending = request = new Image();
+        pending.onload = function () {
+          if (request !== pending) return;
+          photo.src = pending.src;
+          label.textContent = count + ' · 点图放大或缩小';
+        };
+        pending.onerror = function () {
+          if (request === pending) label.textContent = count + ' · 大图加载失败';
+        };
+        pending.src = link.href;
+      }
+      document.querySelectorAll('.hero-visual, .result-grid, .gallery').forEach(function (box) {
+        var links = Array.from(box.querySelectorAll('a'));
+        links.forEach(function (link, i) {
+          link.addEventListener('click', function (e) {
+            if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+            e.preventDefault();
+            group = links;
+            viewer.showModal();
+            document.documentElement.classList.add('viewing');
+            display(i);
+          });
+        });
+      });
+      viewer.addEventListener('close', function () {
+        request = null;
+        photo.removeAttribute('src');
+        document.documentElement.classList.remove('viewing');
+      });
+      document.getElementById('close-photo').onclick = function () { viewer.close(); };
+      document.getElementById('prev-photo').onclick = function () { display(index - 1); };
+      document.getElementById('next-photo').onclick = function () { display(index + 1); };
+      viewer.onkeydown = function (e) {
+        if (frame.classList.contains('zoom')) return;
+        if (e.key === 'ArrowLeft') display(index - 1);
+        if (e.key === 'ArrowRight') display(index + 1);
+      };
+      photo.onclick = function () {
+        frame.classList.toggle('zoom');
+        frame.scrollTop = 0;
+        frame.scrollLeft = (frame.scrollWidth - frame.clientWidth) / 2;
+      };
     }());
   </script>
 </body>
